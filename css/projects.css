@@ -31,7 +31,7 @@
   color: inherit;
 }
 
-.project-link p {
+.project-link ul {
   margin-bottom: 2rem;
 }
 
@@ -52,4 +52,75 @@
 
 .project-link:is(:hover, :focus-visible) strong {
   background: #ffdaa8;
+}
+
+#about, section.resume-section {
+  max-width: 68rem;
+  min-height: auto;
+  padding: 2rem clamp(1.25rem, 5vw, 4rem);
+  scroll-margin-top: 4rem;
+  color: #475361;
+}
+
+#about {
+  padding-top: 3rem;
+  font-size: 1.15rem;
+}
+
+#about h1 {
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  line-height: 1;
+}
+
+.resume-section-content {
+  border-top: 1px solid #d5dade;
+  padding-top: 1.5rem;
+}
+
+.resume-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+article + article {
+  margin-top: 1.6rem;
+}
+
+article h3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem 1rem;
+  font: 800 1.15rem/1.4 Muli, sans-serif;
+  text-transform: none;
+}
+
+article h3 span {
+  font-size: .95rem;
+  color: #994222;
+}
+
+article p {
+  margin-bottom: .5rem;
+  font-weight: 800;
+}
+
+.resume-section ul {
+  padding-left: 1.25rem;
+}
+
+.resume-section li + li {
+  margin-top: .35rem;
+}
+
+#sideNav .navbar-nav .nav-link {
+  color: white;
+  letter-spacing: .025em;
+  font-size: .9rem;
+}
+
+#sideNav .nav-link:is(.active, :hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: .3em;
 }
