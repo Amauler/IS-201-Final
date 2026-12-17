@@ -1,1 +1,298 @@
-file:///Users/austinmauler/Downloads/startbootstrap-resume-gh-pages/css/custom.css {"mtime":1796663741871,"ctime":1796663741871,"size":0,"etag":"3h4eeacfe0","orphaned":false,"typeId":""}
+:root {
+  --navy: #102943;
+  --slate: #526479;
+  --line: #d7e0e9;
+  --paper: #f4f7fa;
+  --accent: #225987;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  padding: 0;
+  color: #344252;
+  font: 1rem/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.wrap {
+  width: min(64rem, 90%);
+  margin-inline: auto;
+}
+
+h1, h2, h3 {
+  font-family: inherit;
+  text-transform: none;
+  letter-spacing: -.025em;
+  color: var(--navy);
+  margin: 0;
+}
+
+a, a:hover {
+  color: var(--navy);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Navigation */
+nav {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+
+nav .wrap {
+  min-height: 4rem;
+  flex-wrap: wrap;
+}
+
+.initials {
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -.065em;
+}
+
+#sections {
+  display: flex;
+  gap: clamp(1rem, 2vw, 2rem);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+#sections a {
+  display: block;
+  padding-block: .75rem;
+}
+
+#sections a:hover, .project-link:hover strong {
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+
+#sections li:last-child a {
+  color: var(--accent);
+}
+
+nav button {
+  display: none;
+  background: white;
+  color: var(--navy);
+  font-weight: 600;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  padding: .45rem .85rem;
+}
+
+/* Introduction */
+header {
+  background: var(--navy);
+  color: #edf3fa;
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+h1 {
+  color: white;
+  font-size: clamp(2.35rem, 5vw, 3.5rem);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+}
+
+header p {
+  margin: .75rem 0;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 500;
+}
+
+header p span {
+  margin-inline: .4rem;
+  color: #91acc6;
+}
+
+.locations {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  color: #c3d4e5;
+  font-size: .92rem;
+}
+
+/* Résumé entries */
+main {
+  padding-bottom: 3rem;
+}
+
+section {
+  padding-top: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+  margin-bottom: 1.35rem;
+}
+
+h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+article + article {
+  margin-top: 1.5rem;
+}
+
+h3, .degree {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  letter-spacing: -.012em;
+}
+
+.degree {
+  margin: .2rem 0 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+article span {
+  flex-shrink: 0;
+  font-size: .92rem;
+  color: var(--slate);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+}
+
+main ul {
+  margin: .55rem 0 0;
+  padding-left: 1.2rem;
+}
+
+main li::marker {
+  color: #67829d;
+}
+
+main li + li {
+  margin-top: .2rem;
+}
+
+/* Skills and projects */
+.skills, .project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.skills li {
+  margin: 0;
+  background: var(--paper);
+  padding: 1rem 1.25rem;
+}
+
+.skills li:last-child {
+  grid-column: 1 / -1;
+}
+
+.skills strong {
+  display: block;
+  color: var(--navy);
+  margin-bottom: .18rem;
+}
+
+.project-link {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  padding: clamp(1.2rem, 3vw, 1.75rem);
+  color: inherit;
+}
+
+.project-link:hover {
+  background: var(--paper);
+}
+
+.project-link span {
+  color: var(--slate);
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+.project-link h3 {
+  font-size: 1.35rem;
+  margin-top: .2rem;
+}
+
+.project-link strong {
+  margin-top: auto;
+  padding-top: 1.25rem;
+  color: var(--accent);
+}
+
+@media (max-width: 65rem) {
+  nav button {
+    display: block;
+  }
+
+  #sections {
+    width: 100%;
+    display: block;
+    max-height: 65vh;
+    overflow: auto;
+  }
+
+  nav button[aria-expanded="false"]:not([hidden]) + #sections {
+    display: none;
+  }
+
+  nav button[aria-expanded="true"] + #sections {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    padding-inline: 5%;
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 43rem) {
+  header p span {
+    display: block;
+    font-size: 0;
+  }
+
+  h3, .degree {
+    flex-direction: column;
+    gap: .1rem;
+  }
+
+  .skills, .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  nav.sticky-top { display: none; }
+  header { background: white; padding: 0; }
+  header, h1, .locations { color: var(--navy); }
+  article, .project-link { break-inside: avoid; }
+  h2 { break-after: avoid; }
+}

@@ -6,146 +6,158 @@
         <meta name="description" content="Austin Mauler’s résumé, including academics, extracurricular activities, awards, and volunteer work." />
         <meta name="author" content="Austin Mauler" />
         <title>Austin Mauler | Résumé</title>
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
-        <link href="css/projects.css" rel="stylesheet" />
+        <link href="css/custom.css" rel="stylesheet" />
     </head>
     <body id="page-top">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" aria-label="Résumé sections">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">Austin Mauler</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#academics">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Technical Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#activities">Leadership &amp; Athletics</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#volunteer">Community Service</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Personal Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="fromscratch.html">Golf Guide ↗</a></li>
+        <nav class="sticky-top" aria-label="Résumé sections">
+            <div class="wrap d-flex align-items-center justify-content-between">
+                <a class="initials" href="#page-top" aria-label="Austin Mauler, back to top">AM</a>
+                <button type="button" aria-expanded="false" aria-controls="sections" hidden>Menu</button>
+                <ul id="sections" class="list-unstyled mb-0">
+                    <li><a href="#academics">Education</a></li>
+                    <li><a href="#skills">Technical Skills</a></li>
+                    <li><a href="#activities">Leadership &amp; Athletics</a></li>
+                    <li><a href="#volunteer">Community Service</a></li>
+                    <li><a href="#projects">Personal Projects</a></li>
+                    <li><a href="fromscratch.html">Golf Guide ↗</a></li>
                 </ul>
             </div>
         </nav>
-        <main class="container-fluid p-0">
-            <header id="about">
-                <h1 class="mb-0">Austin <span class="text-primary">Mauler</span></h1>
-                <p class="mb-0">Provo, Utah | Tallahassee, Florida</p>
-            </header>
-            <section class="resume-section" id="academics">
-                <div class="resume-section-content">
-                    <h2>Education</h2>
-                    <article>
-                        <h3>Brigham Young University <span>Provo, UT</span></h3>
-                        <p>Undergraduate Student | 2026–Present</p>
-                        <ul>
-                            <li>Relevant coursework: Information Systems, Psychology, Nutrition</li>
-                            <li>Academic interests: Business, Accounting, and Information Systems</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Lawton Chiles High School <span>Tallahassee, FL</span></h3>
-                        <p>High School Diploma | 2026</p>
-                        <ul>
-                            <li>Weighted GPA: 4.44</li>
-                            <li>ACT Score: 33</li>
-                            <li>National Honor Society</li>
-                            <li>Scholar Athlete Award (2023, 2024, 2025)</li>
-                            <li>Foreign Language Department Award (2024)</li>
-                        </ul>
-                    </article>
+        <header id="about">
+            <div class="wrap">
+                <h1>Austin Mauler</h1>
+                <p>Brigham Young University <span>|</span> Business &amp; Information Systems</p>
+                <div class="locations">
+                    <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="2.8"/>
+                    </svg>
+                    Provo, Utah &nbsp;·&nbsp; Tallahassee, Florida
                 </div>
-            </section>
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2>Technical Skills</h2>
+            </div>
+        </header>
+        <main class="wrap">
+            <section id="academics">
+                <h2>Education</h2>
+                <article>
+                    <h3>Brigham Young University <span>Provo, UT</span></h3>
+                    <p class="degree">Undergraduate Student <span>2026–Present</span></p>
                     <ul>
-                        <li><strong>Microsoft Excel:</strong> Formulas, financial calculations, data analysis, PivotTables, and conditional formatting</li>
-                        <li><strong>Tableau:</strong> Data visualization, dashboards, and trend analysis</li>
-                        <li><strong>Programming:</strong> Foundational knowledge of VBA and JavaScript</li>
-                        <li><strong>Web Development:</strong> HTML, CSS, Bootstrap, and GitHub Pages</li>
-                        <li><strong>Professional Skills:</strong> Communication, teamwork, leadership, and problem-solving</li>
+                        <li>Relevant coursework: Information Systems, Psychology, Nutrition</li>
+                        <li>Academic interests: Business, Accounting, and Information Systems</li>
                     </ul>
-                </div>
+                </article>
+                <article>
+                    <h3>Lawton Chiles High School <span>Tallahassee, FL</span></h3>
+                    <p class="degree">High School Diploma <span>2026</span></p>
+                    <ul>
+                        <li>Weighted GPA: 4.44</li>
+                        <li>ACT Score: 33</li>
+                        <li>National Honor Society</li>
+                        <li>Scholar Athlete Award (2023, 2024, 2025)</li>
+                        <li>Foreign Language Department Award (2024)</li>
+                    </ul>
+                </article>
             </section>
-            <section class="resume-section" id="activities">
-                <div class="resume-section-content">
-                    <h2>Leadership &amp; Athletics</h2>
-                    <article>
-                        <h3>High School Basketball <span>2022–2026</span></h3>
-                        <ul>
-                            <li>Developed teamwork, discipline, and time management through competitive athletics.</li>
-                            <li>Balanced academic responsibilities with practices, training, and competitions.</li>
-                            <li>Earned multiple Scholar Athlete awards.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Chiles Youth Basketball Camp — Volunteer Coach <span>2023–2025</span></h3>
-                        <ul>
-                            <li>Assisted in coaching and mentoring youth basketball players.</li>
-                            <li>Helped organize drills, activities, and skill development exercises.</li>
-                            <li>Encouraged teamwork, sportsmanship, and individual improvement.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Cross Country <span>2022–2023</span></h3>
-                    </article>
-                    <article>
-                        <h3>One Heart For All Club <span>2023–2024</span></h3>
-                    </article>
-                </div>
+            <section id="skills">
+                <h2>Technical Skills</h2>
+                <ul class="skills">
+                    <li><strong>Microsoft Excel</strong> Formulas, financial calculations, data analysis, PivotTables, and conditional formatting</li>
+                    <li><strong>Tableau</strong> Data visualization, dashboards, and trend analysis</li>
+                    <li><strong>Programming</strong> Foundational knowledge of VBA and JavaScript</li>
+                    <li><strong>Web Development</strong> HTML, CSS, Bootstrap, and GitHub Pages</li>
+                    <li><strong>Professional Skills</strong> Communication, teamwork, leadership, and problem-solving</li>
+                </ul>
             </section>
-            <section class="resume-section" id="volunteer">
-                <div class="resume-section-content">
-                    <h2>Community Service</h2>
-                    <article>
-                        <h3>Lindon Bishop's Storehouse <span>2026</span></h3>
-                        <ul>
-                            <li>Assisted with inventory organization and restocking essential food and personal care products for individuals and families in need.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Second Harvest <span>2022–Present</span></h3>
-                        <ul>
-                            <li>Participated in community service events supporting local food assistance efforts.</li>
-                        </ul>
-                    </article>
-                    <article>
-                        <h3>Helping Hands <span>2020–Present</span></h3>
-                        <ul>
-                            <li>Assisted with hurricane cleanup and disaster relief efforts in affected communities.</li>
-                        </ul>
-                    </article>
-                </div>
+            <section id="activities">
+                <h2>Leadership &amp; Athletics</h2>
+                <article>
+                    <h3>High School Basketball <span>2022–2026</span></h3>
+                    <ul>
+                        <li>Developed teamwork, discipline, and time management through competitive athletics.</li>
+                        <li>Balanced academic responsibilities with practices, training, and competitions.</li>
+                        <li>Earned multiple Scholar Athlete awards.</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Chiles Youth Basketball Camp — Volunteer Coach <span>2023–2025</span></h3>
+                    <ul>
+                        <li>Assisted in coaching and mentoring youth basketball players.</li>
+                        <li>Helped organize drills, activities, and skill development exercises.</li>
+                        <li>Encouraged teamwork, sportsmanship, and individual improvement.</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Cross Country <span>2022–2023</span></h3>
+                </article>
+                <article>
+                    <h3>One Heart For All Club <span>2023–2024</span></h3>
+                </article>
             </section>
-            <section class="resume-section" id="projects">
-                <div class="resume-section-content">
-                    <h2>Personal Projects</h2>
-                    <div class="project-grid">
-                        <a class="project-link golf" href="fromscratch.html">
-                            <span>Golf Instructional Website</span>
-                            <h3>From Tee to Green</h3>
-                            <ul>
-                                <li>Developed an informational website using HTML and CSS.</li>
-                                <li>Organized instructional content and incorporated multimedia elements.</li>
-                            </ul>
-                            <strong>Open golf guide →</strong>
-                        </a>
-                        <a class="project-link" href="webapp.html">
-                            <span>Interactive Web Application</span>
-                            <h3>Ricochet Arena</h3>
-                            <ul>
-                                <li>Created an interactive browser-based arcade game with AI-assisted JavaScript development and HTML Canvas.</li>
-                                <li>Published the application using GitHub Pages.</li>
-                            </ul>
-                            <strong>Play the game →</strong>
-                        </a>
-                    </div>
+            <section id="volunteer">
+                <h2>Community Service</h2>
+                <article>
+                    <h3>Lindon Bishop's Storehouse <span>2026</span></h3>
+                    <ul>
+                        <li>Assisted with inventory organization and restocking essential food and personal care products for individuals and families in need.</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Second Harvest <span>2022–Present</span></h3>
+                    <ul>
+                        <li>Participated in community service events supporting local food assistance efforts.</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Helping Hands <span>2020–Present</span></h3>
+                    <ul>
+                        <li>Assisted with hurricane cleanup and disaster relief efforts in affected communities.</li>
+                    </ul>
+                </article>
+            </section>
+            <section id="projects">
+                <h2>Personal Projects</h2>
+                <div class="project-grid">
+                    <a class="project-link" href="fromscratch.html">
+                        <span>Golf Instructional Website</span>
+                        <h3>From Tee to Green</h3>
+                        <ul>
+                            <li>Developed an informational website using HTML and CSS.</li>
+                            <li>Organized instructional content and incorporated multimedia elements.</li>
+                        </ul>
+                        <strong>Open golf guide →</strong>
+                    </a>
+                    <a class="project-link" href="webapp.html">
+                        <span>Interactive Web Application</span>
+                        <h3>Ricochet Arena</h3>
+                        <ul>
+                            <li>Created an interactive browser-based arcade game with AI-assisted JavaScript development and HTML Canvas.</li>
+                            <li>Published the application using GitHub Pages.</li>
+                        </ul>
+                        <strong>Play the game →</strong>
+                    </a>
                 </div>
             </section>
         </main>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/scripts.js"></script>
+        <script>
+            const menu = document.querySelector('nav button');
+            const nav = menu.closest('nav');
+            const setOpen = open => menu.setAttribute('aria-expanded', String(open));
+            menu.hidden = false;
+            menu.addEventListener('click', () => setOpen(menu.getAttribute('aria-expanded') !== 'true'));
+            document.addEventListener('click', event => {
+                if (!menu.contains(event.target)) setOpen(false);
+            });
+            document.addEventListener('focusin', event => {
+                if (!nav.contains(event.target)) setOpen(false);
+            });
+            document.addEventListener('keydown', event => {
+                if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+                    setOpen(false);
+                    menu.focus();
+                }
+            });
+        </script>
     </body>
 </html>
