@@ -85,6 +85,23 @@ nav button {
 }
 
 /* Introduction */
+header .wrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+.portrait {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  width: clamp(7rem, 13vw, 9rem);
+  height: auto;
+  border: 2px solid #c3d4e5;
+  border-radius: .5rem;
+}
+
 header {
   background: var(--navy);
   color: #edf3fa;
@@ -274,6 +291,20 @@ main li + li {
 }
 
 @media (max-width: 43rem) {
+  header .wrap {
+    display: block;
+    text-align: center;
+  }
+
+  .portrait {
+    width: 6rem;
+    margin-bottom: 1rem;
+  }
+
+  .locations {
+    justify-content: center;
+  }
+
   header p span {
     display: block;
     font-size: 0;
